@@ -46,7 +46,7 @@
 
 - 🔭 Focusing on scalable backends and clean user interfaces.
 - 💡 Exploring modern full-stack architectures and desktop tooling.
-- 📫 How to reach me: *(add your email or preferred social handle here)*
+- 📫 How to reach me: masoumiadrin@gmail.com
 
 ---
 
