@@ -1,50 +1,8 @@
 <div align="center">
   
-  <svg width="150" height="150" viewBox="0 0 150 150" style="display: block; margin: 20px auto;">
-    <defs>
-      <style>
-        @keyframes bubble-morph {
-          0% { d: path('M 75,15 Q 110,15 125,50 Q 110,85 75,100 Q 40,85 25,50 Q 40,15 75,15'); }
-          25% { d: path('M 75,20 Q 115,10 130,45 Q 125,90 75,105 Q 35,95 20,55 Q 30,15 75,20'); }
-          50% { d: path('M 75,25 Q 120,25 128,60 Q 115,95 75,110 Q 30,100 22,65 Q 35,20 75,25'); }
-          75% { d: path('M 75,18 Q 108,12 128,48 Q 110,88 75,102 Q 42,88 28,52 Q 38,10 75,18'); }
-          100% { d: path('M 75,15 Q 110,15 125,50 Q 110,85 75,100 Q 40,85 25,50 Q 40,15 75,15'); }
-        }
-        
-        @keyframes float {
-          0%, 100% { transform: translateY(0px); }
-          50% { transform: translateY(-15px); }
-        }
-        
-        @keyframes glow {
-          0%, 100% { opacity: 0.4; }
-          50% { opacity: 0.8; }
-        }
-        
-        .bubble-shape {
-          animation: bubble-morph 6s ease-in-out infinite, float 3s ease-in-out infinite;
-          fill: white;
-          stroke: #cccccc;
-          stroke-width: 2;
-        }
-        
-        .bubble-glow {
-          animation: glow 2s ease-in-out infinite;
-          fill: none;
-          stroke: #dddddd;
-          stroke-width: 3;
-        }
-      </style>
-    </defs>
-    
-    <!-- Glow effect -->
-    <circle class="bubble-glow" cx="75" cy="75" r="65"/>
-    
-    <!-- Main bubble -->
-    <ellipse class="bubble-shape" cx="75" cy="75" rx="50" ry="50"/>
-  </svg>
-
-  # Hi there, I'm Adrian Masoumi 👋
+  <img src="https://img.shields.io/badge/Adrian%20Masoumi-Software%20Developer-333333?style=flat-square" alt="Adrian Masoumi">
+  
+  # 👋 Hi there, I'm Adrian Masoumi
   
   **Software Developer | Backend & Web Enthusiast**
   
@@ -62,11 +20,25 @@
 
 ## 🛠️ Languages & Technologies
 
+<div>
+
 ### Languages
-`Python` • `PHP` • `JavaScript` • `SQL` • `HTML5` • `CSS3`
+![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
+![PHP](https://img.shields.io/badge/-PHP-333333?style=flat&logo=php)
+![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
+![SQL](https://img.shields.io/badge/-SQL-333333?style=flat&logo=database)
+![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=html5)
+![CSS3](https://img.shields.io/badge/-CSS3-333333?style=flat&logo=css3)
 
 ### Frameworks & Libraries
-`Laravel` • `Flask` • `Express.js` • `Node.js` • `Tailwind CSS` • `Tkinter`
+![Laravel](https://img.shields.io/badge/-Laravel-333333?style=flat&logo=laravel)
+![Flask](https://img.shields.io/badge/-Flask-333333?style=flat&logo=flask)
+![Express.js](https://img.shields.io/badge/-Express.js-333333?style=flat&logo=express)
+![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=node.js)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-333333?style=flat&logo=tailwindcss)
+![Tkinter](https://img.shields.io/badge/-Tkinter-333333?style=flat&logo=python)
+
+</div>
 
 ---
 
@@ -79,5 +51,9 @@
 ---
 
 <div align="center">
-  <i>✨ Built with passion for clean code and great design ✨</i>
+  
+  **✨ Built with passion for clean code and great design ✨**
+  
+  ![Visitors](https://img.shields.io/badge/visitors-%F0%9F%91%80-blue)
+  
 </div>
