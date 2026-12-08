@@ -1,141 +1,83 @@
-<style>
-  @keyframes bubble-morph {
-    0% {
-      border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
-      transform: translate(0, 0) scale(1);
-    }
-    25% {
-      border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
-      transform: translate(-10px, -10px) scale(1.05);
-    }
-    50% {
-      border-radius: 70% 30% 66% 33% / 33% 66% 33% 66%;
-      transform: translate(10px, 10px) scale(0.95);
-    }
-    75% {
-      border-radius: 40% 60% 30% 70% / 40% 70% 30% 60%;
-      transform: translate(-5px, 5px) scale(1.02);
-    }
-    100% {
-      border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
-      transform: translate(0, 0) scale(1);
-    }
-  }
-
-  @keyframes float {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-20px); }
-  }
-
-  @keyframes glow {
-    0%, 100% { box-shadow: 0 0 10px rgba(255, 255, 255, 0.3), inset 0 0 20px rgba(255, 255, 255, 0.1); }
-    50% { box-shadow: 0 0 30px rgba(255, 255, 255, 0.6), inset 0 0 30px rgba(255, 255, 255, 0.2); }
-  }
-
-  .animated-bubble-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 40px 20px;
-    background: linear-gradient(135deg, #f5f5f5 0%, #ffffff 100%);
-  }
-
-  .bubble {
-    width: 150px;
-    height: 150px;
-    background: linear-gradient(135deg, #ffffff 0%, #f0f0f0 100%);
-    border: 2px solid #e0e0e0;
-    animation: bubble-morph 6s ease-in-out infinite, float 3s ease-in-out infinite, glow 2s ease-in-out infinite;
-  }
-
-  .title-animated {
-    display: inline-block;
-    background: linear-gradient(135deg, #333 0%, #666 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-
-  @keyframes slide-in {
-    from { opacity: 0; transform: translateX(-20px); }
-    to { opacity: 1; transform: translateX(0); }
-  }
-
-  .section-title {
-    animation: slide-in 0.6s ease-out;
-  }
-
-  @keyframes pulse-icon {
-    0%, 100% { opacity: 1; transform: scale(1); }
-    50% { opacity: 0.7; transform: scale(1.1); }
-  }
-
-  .icon-pulse {
-    display: inline-block;
-    animation: pulse-icon 2s ease-in-out infinite;
-  }
-
-  .tech-tag {
-    display: inline-block;
-    padding: 6px 12px;
-    margin: 4px;
-    background: #f5f5f5;
-    border: 1px solid #e0e0e0;
-    border-radius: 20px;
-    font-size: 0.85em;
-    transition: all 0.3s ease;
-  }
-
-  .tech-tag:hover {
-    background: #ffffff;
-    border-color: #333;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    transform: translateY(-2px);
-  }
-</style>
-
 <div align="center">
-  <div class="animated-bubble-container">
-    <div class="bubble"></div>
-  </div>
+  
+  <svg width="150" height="150" viewBox="0 0 150 150" style="display: block; margin: 20px auto;">
+    <defs>
+      <style>
+        @keyframes bubble-morph {
+          0% { d: path('M 75,15 Q 110,15 125,50 Q 110,85 75,100 Q 40,85 25,50 Q 40,15 75,15'); }
+          25% { d: path('M 75,20 Q 115,10 130,45 Q 125,90 75,105 Q 35,95 20,55 Q 30,15 75,20'); }
+          50% { d: path('M 75,25 Q 120,25 128,60 Q 115,95 75,110 Q 30,100 22,65 Q 35,20 75,25'); }
+          75% { d: path('M 75,18 Q 108,12 128,48 Q 110,88 75,102 Q 42,88 28,52 Q 38,10 75,18'); }
+          100% { d: path('M 75,15 Q 110,15 125,50 Q 110,85 75,100 Q 40,85 25,50 Q 40,15 75,15'); }
+        }
+        
+        @keyframes float {
+          0%, 100% { transform: translateY(0px); }
+          50% { transform: translateY(-15px); }
+        }
+        
+        @keyframes glow {
+          0%, 100% { opacity: 0.4; }
+          50% { opacity: 0.8; }
+        }
+        
+        .bubble-shape {
+          animation: bubble-morph 6s ease-in-out infinite, float 3s ease-in-out infinite;
+          fill: white;
+          stroke: #cccccc;
+          stroke-width: 2;
+        }
+        
+        .bubble-glow {
+          animation: glow 2s ease-in-out infinite;
+          fill: none;
+          stroke: #dddddd;
+          stroke-width: 3;
+        }
+      </style>
+    </defs>
+    
+    <!-- Glow effect -->
+    <circle class="bubble-glow" cx="75" cy="75" r="65"/>
+    
+    <!-- Main bubble -->
+    <ellipse class="bubble-shape" cx="75" cy="75" rx="50" ry="50"/>
+  </svg>
 
-  # <span class="title-animated">Hi there, I'm Adrian Masoumi</span> <span class="icon-pulse">👋</span>
+  # Hi there, I'm Adrian Masoumi 👋
   
   **Software Developer | Backend & Web Enthusiast**
   
   A dedicated developer focused on building functional, responsive, and data-driven web applications and software tools.
+
 </div>
 
 ---
 
-### <span class="section-title">🚀 Currently Working On</span>
+## 🚀 Currently Working On
 
 - **[Ariakhan](https://github.com/your-username/ariakhan)** — A dedicated platform for discovering book summaries and podcasts, making knowledge and stories accessible and engaging.
 
 ---
 
-### <span class="section-title">🛠️ Languages & Technologies</span>
+## 🛠️ Languages & Technologies
 
-#### Languages
-<span class="tech-tag">Python</span>
-<span class="tech-tag">PHP</span>
-<span class="tech-tag">JavaScript</span>
-<span class="tech-tag">SQL</span>
-<span class="tech-tag">HTML5</span>
-<span class="tech-tag">CSS3</span>
+### Languages
+`Python` • `PHP` • `JavaScript` • `SQL` • `HTML5` • `CSS3`
 
-#### Frameworks & Libraries
-<span class="tech-tag">Laravel</span>
-<span class="tech-tag">Flask</span>
-<span class="tech-tag">Express.js</span>
-<span class="tech-tag">Node.js</span>
-<span class="tech-tag">Tailwind CSS</span>
-<span class="tech-tag">Tkinter</span>
+### Frameworks & Libraries
+`Laravel` • `Flask` • `Express.js` • `Node.js` • `Tailwind CSS` • `Tkinter`
 
 ---
 
-### <span class="section-title">📌 About Me</span>
+## 📌 About Me
 
 - 🔭 Focusing on scalable backends and clean user interfaces.
 - 💡 Exploring modern full-stack architectures and desktop tooling.
 - 📫 How to reach me: *(add your email or preferred social handle here)*
+
+---
+
+<div align="center">
+  <i>✨ Built with passion for clean code and great design ✨</i>
+</div>
